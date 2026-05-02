@@ -245,7 +245,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const link = document.querySelector(`.nav-links a[href="#${id}"]`);
       if (link) {
         if (scrollY >= top && scrollY < top + height) {
-          link.style.color = '#e8e8f0';
+          link.style.color = 'var(--text-primary)';
         } else {
           link.style.color = '';
         }
